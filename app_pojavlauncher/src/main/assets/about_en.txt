@@ -17,7 +17,7 @@
  • Thanks to <a href="https://mc-heads.net">MCHeads</a> for providing Minecraft avatars.
  
 * Notes:<br>
- - Fireplus Launcher is based on the open-source PojavLauncher project and may still be under development.<br>
+ - Fireplus Launcher is an open-source Minecraft Java launcher for Android and may still be under development. Upstream credits and license information are listed above.<br>
  - This app is not affiliated with Minecraft, Mojang or Microsoft.<br><br>
  
 * Translators can be found at <a href="https://crowdin.com/project/pojavlauncher">Crowdin</a>
