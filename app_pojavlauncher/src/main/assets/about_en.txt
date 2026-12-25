@@ -1,4 +1,4 @@
-%s (Minecraft Java Launcher for Android), version %s by Tran Khanh Duy (based on "Boardwalk" app)<br>
+%s (Minecraft Java Launcher for Android), version %s (based on "Boardwalk" app)<br>
 
 * License:<br>
  • This application is licensed under <a href="https://github.com/PojavLauncherTeam/PojavLauncher/blob/master/LICENSE">GNU GPLv3</a>.<br>
@@ -17,7 +17,7 @@
  • Thanks to <a href="https://mc-heads.net">MCHeads</a> for providing Minecraft avatars.
  
 * Notes:<br>
- - This app is under development and might not be stable.<br>
+ - Fireplus Launcher is based on the open-source PojavLauncher project and may still be under development.<br>
  - This app is not affiliated with Minecraft, Mojang or Microsoft.<br><br>
  
 * Translators can be found at <a href="https://crowdin.com/project/pojavlauncher">Crowdin</a>
