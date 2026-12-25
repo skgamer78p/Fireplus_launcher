@@ -31,12 +31,13 @@ jobs:
 
       - name: Get LTW
         run: |
-          apt update && apt install wget
+          # wget is preinstalled on GitHub-hosted Ubuntu runners.
           cd app_pojavlauncher/libs
           wget https://github.com/PojavLauncherTeam/LTW/releases/latest/download/ltw-release.aar
 
       - name: Get JRE 8
         uses: dawidd6/action-download-artifact@v9
+        continue-on-error: true
         with:
           workflow: build.yml
           path: app_pojavlauncher/src/main/assets/components/jre
@@ -47,6 +48,7 @@ jobs:
 
       - name: Get JRE17
         uses: dawidd6/action-download-artifact@v9
+        continue-on-error: true
         with:
           workflow: build.yml
           path: app_pojavlauncher/src/main/assets/components/jre-new
@@ -57,6 +59,7 @@ jobs:
 
       - name: Get JRE21
         uses: dawidd6/action-download-artifact@v9
+        continue-on-error: true
         with:
           workflow: build.yml
           path: app_pojavlauncher/src/main/assets/components/jre-21
@@ -97,9 +100,9 @@ jobs:
 
       - name: Build Fireplus Launcher APK without runtime
         run: |
-          rm -r app_pojavlauncher/src/main/assets/components/jre
-          rm -r app_pojavlauncher/src/main/assets/components/jre-new
-          rm -r app_pojavlauncher/src/main/assets/components/jre-21
+          rm -rf app_pojavlauncher/src/main/assets/components/jre
+          rm -rf app_pojavlauncher/src/main/assets/components/jre-new
+          rm -rf app_pojavlauncher/src/main/assets/components/jre-21
           gradle assembleDebug
           mv app_pojavlauncher/build/outputs/apk/debug/app_pojavlauncher-debug.apk out/app-debug-noruntime.apk
       - name: Gen md5sums
